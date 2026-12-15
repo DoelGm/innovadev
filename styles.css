@@ -1,0 +1,43 @@
+.inicio{
+    width: 100%;
+    min-height: calc(100vh - 70px);
+
+    background: url(assets/84086-584871133_medium.gif);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+}
+
+.inicio h1{
+    font-size: 75px;
+}
+
+.escritura {
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    vertical-align: bottom;
+
+    border-right: 3px solid #00bfff;
+
+    width: 0;
+
+    animation: escribir 3s steps(97) forwards,
+               cursor 0.7s step-end infinite;
+}
+
+@keyframes escribir {
+    from {
+        width: 0;
+    }
+    to {
+        width: 97ch;
+    }
+}
+
+@keyframes cursor {
+    50% {
+        border-color: transparent;
+    }
+}
