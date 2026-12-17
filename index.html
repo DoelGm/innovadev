@@ -35,7 +35,7 @@
                     <li class="nav-item px-3">
                         <a class="nav-link" href="#contacto">contacto</a>
                     </li>
-                    <button type="button" class="btn bg-info bg-opacity-50">
+                    <button type="button" class="btn bg-info bg-opacity-50" onclick="window.open('https://wa.me/524493988959?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20tus%20servicios.', '_blank')">
                         Hablemos
                     </button>
                 </ul>
@@ -58,12 +58,12 @@
                     conectan personas y hacen crecer negocios.</span>
                 </p>
 
-                <a class="btn btn-light text-black mx-2 rounded-4 fw-semibold border-info" href="#">
+                <a class="btn btn-light text-black mx-2 rounded-4 fw-semibold border-info" href="#servicios">
                     Conoce nuestros servicios <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
                     <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
                     </svg>
                 </a>
-                <a class="btn btn-outline-light  rounded-4 border-info" href="#"> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chat-left-dots-fill" viewBox="0 0 16 16">
+                <a class="btn btn-outline-light  rounded-4 border-info" href="#contacto"> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chat-left-dots-fill" viewBox="0 0 16 16">
                     <path d="M0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4.414a1 1 0 0 0-.707.293L.854 15.146A.5.5 0 0 1 0 14.793zm5 4a1 1 0 1 0-2 0 1 1 0 0 0 2 0m4 0a1 1 0 1 0-2 0 1 1 0 0 0 2 0m3 1a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/>
                     </svg> Contactanos
                 </a>
@@ -191,85 +191,115 @@
 </section>
 
 
-<section class="Proyectos bg-secondary mt-5 pt-5 text-white" id="proyectos" >
 
-    <div class="row m-5">
+<section class="Proyectos bg-dark text-white py-5 mt-5" id="proyectos">
 
-        <div class="col-md-2"></div>
+    <div class="container">
 
-        <div class="col-md-4">
-            <h1>Proyectos destacados</h1>
-        </div>
+        <!-- Encabezado -->
+        <div class="row align-items-center mb-5">
 
-        <div class="col-md-4">
-            <p class="text-start fst-italic fs-6">
-                Explora algunos de nuestros proyectos más recientes
-                y descubre cómo hemos ayudado a nuestros clientes
-                a alcanzar sus objetivos.
-            </p>
-        </div>
-
-    </div>
-
-    <div class="row m-5">
-
-        <div class="col-md-2"></div>
-
-        <div class="col-md-10 justify-content-center">
-            <div class="row g-3 ">
-
-                <div class="col-md-3">
-                    <div class="card shadow-sm border-start">
-                        <img src="assets/inglescaptura.png"
-                            class="card-img-top"
-                            alt="Ingles activo" style="height: 20vw; ">
-                        <div class="card-body">
-                            <h5 class="card-title">Sistema escolar</h5>
-                            <p class="card-text">
-                                Un sistema integral para la gestión escolar.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-3">
-                    <div class="card shadow-sm border-start">
-                        <img src="assets/capsville.png"
-                            class="card-img-top"
-                            alt="Proyecto 2" style="height: 20vw; ">
-                        <div class="card-body">
-                            <h5 class="card-title">Caps Ville</h5>
-                            <p class="card-text">
-                                Catalogo de productos.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-3">
-                    <div class="card shadow-sm border-start">
-                        <img src="assets/myconsult.png"
-                            class="card-img-top"
-                            alt="Proyecto 3 " style="height: 20vw; ">
-                        <div class="card-body">
-                            <h5 class="card-title">App agenda de citas</h5>
-                            <p class="card-text">
-                                Aplicación para gestionar citas médicas.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
+            <div class="col-md-6">
+                <h1 class="fw-bold display-5">
+                    Proyectos destacados
+                </h1>
             </div>
+
+            <div class="col-md-6">
+                <p class="text-white-50 fs-5 mb-0">
+                    Explora algunos de nuestros proyectos más recientes
+                    y descubre cómo hemos ayudado a nuestros clientes
+                    a alcanzar sus objetivos.
+                </p>
+            </div>
+
         </div>
 
-      <div class="col-md-2"></div>
+        <!-- Tarjetas -->
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow border-0">
+
+                    <img src="assets/inglescaptura.png"
+                         class="card-img-top"
+                         alt="Inglés Activo"
+                         style="height: 25vw; object-fit: cover;">
+
+                    <div class="card-body p-4">
+                        <h5 class="card-title fw-bold">
+                            Sistema escolar
+                        </h5>
+
+                        <p class="card-text text-secondary">
+                            Un sistema integral para la gestión escolar.
+                        </p>
+
+                        <span class="badge bg-primary">
+                            Desarrollo web
+                        </span>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow border-0">
+
+                    <img src="assets/capsville.png"
+                         class="card-img-top"
+                         alt="Caps Ville"
+                         style="height: 25vw; object-fit: cover;">
+
+                    <div class="card-body p-4">
+                        <h5 class="card-title fw-bold">
+                            Caps Ville
+                        </h5>
+
+                        <p class="card-text text-secondary">
+                            Catálogo digital para la visualización de productos.
+                        </p>
+
+                        <span class="badge bg-primary">
+                            E-commerce
+                        </span>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow border-0">
+
+                    <img src="assets/myconsult.png"
+                         class="card-img-top"
+                         alt="MyConsult MD"
+                         style="height: 25vw; object-fit: cover;">
+
+                    <div class="card-body p-4">
+                        <h5 class="card-title fw-bold">
+                            MyConsult MD
+                        </h5>
+
+                        <p class="card-text text-secondary">
+                            Aplicación móvil para gestionar citas médicas
+                            y recordatorios.
+                        </p>
+
+                        <span class="badge bg-primary">
+                            Aplicación móvil
+                        </span>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
 
     </div>
-
-    <div class="border-bottom"></div>
 
 </section>
+
 
 
         
