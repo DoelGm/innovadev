@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
+    <script src="correo.js"></script>
      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <title></title>
 </head>
@@ -23,16 +24,16 @@
                         <a class="nav-link active" aria-current="page" href="#">Inicio</a>
                     </li>
                     <li class="nav-item px-3">
-                        <a class="nav-link" href="#">Nosotros</a>
+                        <a class="nav-link" href="#nosotros">Nosotros</a>
                     </li>
                     <li class="nav-item px-3">
-                        <a class="nav-link" href="#">Servicios</a>
+                        <a class="nav-link" href="#servicios">Servicios</a>
                     </li>
                     <li class="nav-item px-3">
-                        <a class="nav-link" href="#">Proyectos</a>
+                        <a class="nav-link" href="#proyectos">Proyectos</a>
                     </li>
                     <li class="nav-item px-3">
-                        <a class="nav-link" href="#">contacto</a>
+                        <a class="nav-link" href="#contacto">contacto</a>
                     </li>
                     <button type="button" class="btn bg-info bg-opacity-50">
                         Hablemos
@@ -72,12 +73,62 @@
     </div>
 </section>
 
-<section class="Nosotros">
 
+<section class="Nosotros bg-dark text-white p-4" id="nosotros">
+    <div class="container my-5 ">
+        <div class="row">
 
+            <div class="col-md-4">
+                <h1>Creamos soluciones con propósito</h1>
+            </div>
+
+        </div>
+
+        <div class="row mt-4">
+
+            <div class="col-md-4">
+                <p class="fs-4 fst-italic">
+                    No solo escribimos código. Entendemos tu negocio para
+                    construir herramientas que generen valor real.
+                </p>
+            </div>
+
+            <div class="col-md-8">
+                <div class="row">
+
+                    <div class="col-md-4">
+                        <h2 class="h4">Misión</h2>
+                        <p class="fs-6">
+                            Convertir ideas en soluciones digitales accesibles,
+                            sólidas y escalables.
+                        </p>
+                    </div>
+
+                    <div class="col-md-4">
+                        <h2 class="h4">Visión</h2>
+                        <p class="fs-6">
+                            Ser aliados tecnológicos de referencia para
+                            empresas que quieren avanzar.
+                        </p>
+                    </div>
+
+                    <div class="col-md-4">
+                        <h2 class="h4">Valores</h2>
+                        <p class="fs-6">
+                            Innovación, cercanía, excelencia, transparencia
+                            y compromiso en cada proyecto.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
 </section>
 
-<section class="Servicios">
+
+<section class="Servicios" id="servicios">
     <div class="row m-5">
         <div class="col-md-2"></div>
         <div class="col-md-4 d-flex justify-content-start">
@@ -139,38 +190,195 @@
     <div class="border-bottom"></div>
 </section>
 
-<section class="Proyectos">
+
+<section class="Proyectos bg-secondary mt-5 pt-5 text-white" id="proyectos" >
+
+    <div class="row m-5">
+
+        <div class="col-md-2"></div>
+
+        <div class="col-md-4">
+            <h1>Proyectos destacados</h1>
+        </div>
+
+        <div class="col-md-4">
+            <p class="text-start fst-italic fs-6">
+                Explora algunos de nuestros proyectos más recientes
+                y descubre cómo hemos ayudado a nuestros clientes
+                a alcanzar sus objetivos.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="row m-5">
+
+        <div class="col-md-2"></div>
+
+        <div class="col-md-10 justify-content-center">
+            <div class="row g-3 ">
+
+                <div class="col-md-3">
+                    <div class="card shadow-sm border-start">
+                        <img src="assets/inglescaptura.png"
+                            class="card-img-top"
+                            alt="Ingles activo" style="height: 20vw; ">
+                        <div class="card-body">
+                            <h5 class="card-title">Sistema escolar</h5>
+                            <p class="card-text">
+                                Un sistema integral para la gestión escolar.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card shadow-sm border-start">
+                        <img src="assets/capsville.png"
+                            class="card-img-top"
+                            alt="Proyecto 2" style="height: 20vw; ">
+                        <div class="card-body">
+                            <h5 class="card-title">Caps Ville</h5>
+                            <p class="card-text">
+                                Catalogo de productos.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card shadow-sm border-start">
+                        <img src="assets/myconsult.png"
+                            class="card-img-top"
+                            alt="Proyecto 3 " style="height: 20vw; ">
+                        <div class="card-body">
+                            <h5 class="card-title">App agenda de citas</h5>
+                            <p class="card-text">
+                                Aplicación para gestionar citas médicas.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+      <div class="col-md-2"></div>
+
+    </div>
+
+    <div class="border-bottom"></div>
+
+</section>
+
+
+        
+
+
 
     
 </section>
 
-<section class="Contacta">
 
-    <div class="row m-5">
+<section class="Contacta" id="contacto">
+
+    <div class="row m-5 align-items-center">
+
+        <!-- Columna izquierda -->
         <div class="col-md-2"></div>
+
         <div class="col-md-4">
-             <h1>Construyamos algo increíble juntos.</h1>
-             <p class="text-start text-break fst-italic fs-6">Cuéntanos tu idea, desafío o próximo proyecto. Estamos listos para escucharte y encontrar la mejor solución.</p>
-             <button class="btn btn-light border-dark">Iniciar conversacion <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
-                <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+
+            <h1>Construyamos algo increíble juntos.</h1>
+
+            <p class="text-start text-break fst-italic fs-6">
+                Cuéntanos tu idea, desafío o próximo proyecto.
+                Estamos listos para escucharte y encontrar la mejor solución.
+            </p>
+
+            <button type="button" class="btn btn-light border-dark">
+                Iniciar conversacion
+
+                <svg xmlns="http://www.w3.org/2000/svg"
+                    width="16" height="16" fill="currentColor"
+                    class="bi bi-arrow-right" viewBox="0 0 16 16">
+
+                    <path fill-rule="evenodd"
+                        d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
                 </svg>
-             </button>
+            </button>
+
         </div>
+
+        <!-- Columna derecha: formulario -->
         <div class="col-md-4">
-            <div class="container bg-body-tertiary rounded-2 shadow-sm p-3 ">
-                <div class="mb-3">
-                    <label for="exampleFormControlInput1" class="form-label">Correo electronico</label>
-                    <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+
+            <form id="formContacto" onsubmit="enviarFormulario(event)">
+
+                <div class="bg-body-tertiary rounded-3 shadow-sm p-4">
+
+                    <h3 class="text-center mb-4">Contáctanos</h3>
+
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label">
+                            Nombre
+                        </label>
+
+                        <input type="text" class="form-control"
+                            id="nombre" name="nombre"
+                            placeholder="Tu nombre" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="correo" class="form-label">
+                            Correo electrónico
+                        </label>
+
+                        <input type="email" class="form-control"
+                            id="correo" name="correo"
+                            placeholder="name@example.com" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="asunto" class="form-label">
+                            Asunto
+                        </label>
+
+                        <input type="text" class="form-control"
+                            id="asunto" name="asunto"
+                            placeholder="Motivo de contacto" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="mensaje" class="form-label">
+                            Escríbenos tus ideas
+                        </label>
+
+                        <textarea class="form-control"
+                            id="mensaje" name="mensaje"
+                            rows="4"
+                            placeholder="Escribe tu mensaje..."
+                            required></textarea>
+                    </div>
+
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-primary">
+                            Enviar mensaje
+                        </button>
+                    </div>
+
                 </div>
-                <div class="mb-3">
-                    <label for="exampleFormControlTextarea1" class="form-label">Escribenos tus ideas </label>
-                    <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
-                </div>
-            </div>
+
+            </form>
+
         </div>
+
     </div>
-<div class="border-bottom"></div>
+
+    <div class="border-bottom"></div>
+
 </section>
+
 
 <footer class="bg-dark text-light p-2">
     <div class="row m-5">
@@ -189,16 +397,16 @@
                     <a class="nav-link text-light" aria-current="page" href="#">Inicio</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link text-light" href="#">Nosotros</a>
+                    <a class="nav-link text-light" href="#nosotros">Nosotros</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link text-light" href="#">Servicios</a>
+                    <a class="nav-link text-light" href="#servicios">Servicios</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link text-light" >Proyectos</a>
+                    <a class="nav-link text-light" href="#proyectos">Proyectos</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link text-light">Contacto</a>
+                    <a class="nav-link text-light" href="#contacto">Contacto</a>
                 </li>
             </ul>
         </div>
