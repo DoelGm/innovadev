@@ -1,4 +1,30 @@
-.inicio{
+
+/* =================================
+   CONFIGURACIÓN GENERAL
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* =================================
+   SECCIÓN INICIO
+================================= */
+
+.inicio {
     width: 100%;
     min-height: calc(100vh - 70px);
 
@@ -6,12 +32,20 @@
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
-
 }
 
-.inicio h1{
-    font-size: 75px;
+.inicio h1 {
+    font-size: clamp(2rem, 5vw, 4.5rem);
 }
+
+.inicio p {
+    font-size: clamp(1rem, 2vw, 1.4rem);
+}
+
+
+/* =================================
+   ANIMACIÓN DE ESCRITURA
+================================= */
 
 .escritura {
     display: inline-block;
@@ -23,14 +57,16 @@
 
     width: 0;
 
-    animation: escribir 3s steps(97) forwards,
-               cursor 0.7s step-end infinite;
+    animation:
+        escribir 3s steps(97) forwards,
+        cursor 0.7s step-end infinite;
 }
 
 @keyframes escribir {
     from {
         width: 0;
     }
+
     to {
         width: 97ch;
     }
@@ -40,4 +76,156 @@
     50% {
         border-color: transparent;
     }
+}
+
+
+/* =================================
+   RESPONSIVE GENERAL
+================================= */
+
+/* Títulos */
+h1 {
+    font-size: clamp(1.8rem, 4vw, 3.5rem);
+}
+
+
+/* =================================
+   TABLETS Y PANTALLAS MEDIANAS
+================================= */
+
+@media screen and (max-width: 991px) {
+
+    /* Inicio */
+    .inicio .col-8 {
+        width: 90%;
+        margin: auto;
+    }
+
+    .inicio h1 {
+        font-size: clamp(2rem, 5vw, 3.5rem);
+    }
+
+    /* Navbar */
+    .navbar-brand {
+        padding-left: 0 !important;
+    }
+
+    .navbar-collapse {
+        padding: 15px;
+    }
+
+    /* Servicios */
+    .Servicios .row {
+        margin-left: 1rem !important;
+        margin-right: 1rem !important;
+    }
+
+}
+
+
+/* =================================
+   CELULARES
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* Inicio */
+    .inicio {
+        padding: 30px 10px;
+    }
+
+    .inicio .col-8 {
+        width: 100%;
+    }
+
+    .inicio h1 {
+        font-size: 2rem;
+    }
+
+    .inicio p {
+        font-size: 1rem !important;
+    }
+
+    .inicio .p-4 {
+        padding: 1rem !important;
+    }
+
+    /* Animación */
+    .escritura {
+        width: auto;
+        white-space: normal;
+        overflow: visible;
+        border-right: none;
+        animation: none;
+    }
+
+    /* Botones */
+    .inicio a {
+        display: inline-block;
+        margin: 5px !important;
+    }
+
+    /* Nosotros */
+    .Nosotros h1 {
+        font-size: 1.8rem;
+    }
+
+    /* Servicios */
+    .Servicios .row {
+        margin: 1rem !important;
+    }
+
+    .Servicios .card {
+        width: 100% !important;
+        margin: 10px 0 !important;
+    }
+
+    .Servicios .col-md-8 {
+        flex-direction: column;
+    }
+
+    /* Proyectos */
+    .Proyectos h1 {
+        font-size: 1.8rem;
+    }
+
+    /* Contacto */
+    .Contacta .row {
+        margin: 1rem !important;
+    }
+
+    .Contacta form {
+        margin-top: 25px;
+    }
+
+    /* Footer */
+    footer .row {
+        margin: 1rem !important;
+    }
+
+}
+
+
+/* =================================
+   CELULARES PEQUEÑOS
+================================= */
+
+@media screen and (max-width: 576px) {
+
+    .inicio h1 {
+        font-size: 1.8rem;
+    }
+
+    .inicio p {
+        font-size: 0.95rem !important;
+    }
+
+    .Proyectos .card img {
+        max-width: 85%;
+    }
+
+    .Proyectos .d-flex {
+        height: 200px !important;
+    }
+
 }
