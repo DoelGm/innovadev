@@ -79,6 +79,73 @@ img {
 }
 
 
+
+
+/* Sistema general de animaciones */
+
+.reveal {
+    opacity: 0;
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Direcciones */
+
+.fade-up {
+    transform: translateY(40px);
+}
+
+.fade-down {
+    transform: translateY(-30px);
+}
+
+.fade-left {
+    transform: translateX(-40px);
+}
+
+.fade-right {
+    transform: translateX(40px);
+}
+
+/* Elementos visibles */
+
+.reveal.active {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+/* Retrasos */
+
+.delay-1 {
+    transition-delay: 0.2s;
+}
+
+.delay-2 {
+    transition-delay: 0.4s;
+}
+
+.delay-3 {
+    transition-delay: 0.6s;
+}
+
+.delay-4 {
+    transition-delay: 0.8s;
+}
+
+/* Accesibilidad */
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+
+
+
 /* =================================
    RESPONSIVE GENERAL
 ================================= */
@@ -120,6 +187,115 @@ h1 {
         margin-right: 1rem !important;
     }
 
+}
+
+
+/* Tarjetas de Nosotros */
+.Nosotros .card {
+    position: relative;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+
+    cursor: pointer;
+}
+
+/* Efecto al pasar el cursor */
+.Nosotros .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+    border-color: #0d6efd;
+}
+
+/* Animación del título */
+.Nosotros .card-title {
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.Nosotros .card:hover .card-title {
+    color: #0d6efd;
+}
+
+/* Accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+    .Nosotros .card,
+    .Nosotros .card-title,
+    .Nosotros .card a {
+        transition: none;
+    }
+    
+}
+/* Tarjetas de servicios */
+.Servicios .card {
+    position: relative;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+
+    cursor: pointer;
+}
+
+/* Efecto al pasar el cursor */
+.Servicios .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+    border-color: #0d6efd;
+}
+
+/* Animación del título */
+.Servicios .card-title {
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.Servicios .card:hover .card-title {
+    color: #0d6efd;
+    transform: translateX(5px);
+}
+
+/* Animación del enlace */
+.Servicios .card a {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.Servicios .card:hover a {
+    transform: translateX(5px);
+}
+
+/* Accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+    .Servicios .card,
+    .Servicios .card-title,
+    .Servicios .card a {
+        transition: none;
+    }
+}
+/* Tarjetas de servicios */
+.Empresas img {
+    position: relative;
+    border-radius: 12px;
+
+    transition:
+        transform 0.35s ease;
+
+    cursor: pointer;
+}
+
+/* Efecto al pasar el cursor */
+.Empresas img:hover {
+    transform: translateY(-10px);
 }
 
 
