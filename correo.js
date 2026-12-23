@@ -15,7 +15,7 @@ async function enviarFormulario(event) {
     try {
 
         const respuesta = await fetch(
-            'http://localhost:3000/api/contacto',
+            'https://backend-correos-innovadev.vercel.app/api/contacto',
             {
                 method: 'POST',
 
